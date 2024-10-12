@@ -14,6 +14,6 @@
 
 ## Funcionalidad 8: Configurar el idioma de las publicaciones
 
-## Funcionalidad 9: 
+## Funcionalidad 9: Determinar la URL de mi publicación
 
 ## Funcionalidad 10: 
