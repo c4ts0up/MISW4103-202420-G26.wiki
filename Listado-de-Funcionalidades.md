@@ -12,7 +12,7 @@
 
 ## Funcionalidad 7: Agregar un miembro a la página
 
-## Funcionalidad 8: 
+## Funcionalidad 8: Configurar el idioma de las publicaciones
 
 ## Funcionalidad 9: 
 
