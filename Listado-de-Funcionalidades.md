@@ -16,4 +16,4 @@
 
 ## Funcionalidad 9: Determinar la URL de mi publicación
 
-## Funcionalidad 10: 
+## Funcionalidad 10: Filtrar la busqueda de miembros
