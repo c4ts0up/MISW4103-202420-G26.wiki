@@ -5,10 +5,10 @@ El usuario administrador del servicio Ghost puede cambiar el nombre en su perfil
 El usuario administrador del servicio Ghost puede actualizar su zona horaria para fijar una hora y fecha a todas las publicaciones.
 
 ## Funcionalidad 3: Eliminar un miembro de la página
-El usuario administrador del servidor Ghost puede eliminar un usuario suscriptor de su servicio Ghost para que pierda acceso a la cuenta de usuario suscrito y su funcionalidad correspondiente.
+El usuario administrador del servicio Ghost puede eliminar un usuario suscriptor de su servicio Ghost para que pierda acceso a la cuenta de usuario suscrito y su funcionalidad correspondiente.
 
-## Funcionalidad 4: Registrarse como usuario en la página pública
-Un usuario del sitio web puede registrarse como usuario suscriptor para tener una cuenta con la cuál acceder a la funcionalidad de un usuario suscrito al servicio Ghost.
+## Funcionalidad 4: Importar usuarios a través de un CSV
+El usuario administrador del servicio Ghost puede importar usuarios suscriptores usando un archivo CSV para portar la información afuera del servicio.
 
 ## Funcionalidad 5: Modificar el correo electrónico de un usuario suscriptor
 El usuario administrador del servidor Ghost puede modificar el correo electrónico de un usuario suscriptor de su servicio Ghost para actualizar la información personal del usuario.
