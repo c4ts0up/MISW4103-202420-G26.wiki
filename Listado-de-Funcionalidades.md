@@ -1,12 +1,17 @@
-## Funcionalidad 1: 
+## Funcionalidad 1: Actualizar nombre de perfil
+El usuario administrador del servicio Ghost puede cambiar el nombre en su perfil para actualizar la información personal mostrada.
 
-## Funcionalidad 2: 
+## Funcionalidad 2: Actualizar zona horaria
+El usuario administrador del servicio Ghost puede actualizar su zona horaria para fijar una hora y fecha a todas las publicaciones.
 
-## Funcionalidad 3: 
+## Funcionalidad 3: Eliminar un miembro de la página
+El usuario administrador del servidor Ghost puede eliminar un usuario suscriptor de su servicio Ghost para que pierda acceso a su servicio Ghost.
 
-## Funcionalidad 4: 
+## Funcionalidad 4: Registrarse como usuario en la página pública
+Un usuario del sitio web puede registrarse como usuario suscriptor para tener una cuenta con la cuál acceder a la funcionalidad de un usuario suscrito al servicio Ghost.
 
-## Funcionalidad 5: 
+## Funcionalidad 5: Ingresar como usuario suscriptor a la página pública
+Un usuario del sitio web registrado previamente puede ingresar como usuario suscriptor para acceder al sitio web completo y configurar sus preferencias de _newsletters_.
 
 ## Funcionalidad 6: Programar una publicación
 
