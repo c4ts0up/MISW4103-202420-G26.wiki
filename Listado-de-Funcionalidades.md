@@ -10,8 +10,8 @@ El usuario administrador del servidor Ghost puede eliminar un usuario suscriptor
 ## Funcionalidad 4: Registrarse como usuario en la página pública
 Un usuario del sitio web puede registrarse como usuario suscriptor para tener una cuenta con la cuál acceder a la funcionalidad de un usuario suscrito al servicio Ghost.
 
-## Funcionalidad 5: Ingresar como usuario suscriptor a la página pública
-Un usuario del sitio web registrado previamente puede ingresar como usuario suscriptor para acceder al sitio web completo y configurar sus preferencias de _newsletters_.
+## Funcionalidad 5: Modificar el correo electrónico de un usuario suscritor
+El usuario administrador del servidor Ghost puede modificar el correo electrónico de un usuario suscriptor de su servicio Ghost para actualizar la información personal del usuario.
 
 ## Funcionalidad 6: Programar una publicación
 
