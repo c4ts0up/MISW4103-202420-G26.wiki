@@ -1,7 +1,10 @@
 # monkey-cypress
-Se incluyen diversas ejecuciones. Algunas requieren modificaciones en el código para ser perfectamente reproducibles:
-| Seed | Modificaciones |
-| --- | ---- |
+Se incluyen diversas ejecuciones. Algunas requieren modificaciones en el código para ser perfectamente reproducibles. La ejecución más larga tuvo la mayor cantidad de modificaciones y la semilla `666`:
+| Seed | Modificaciones | Evidencias |
+| ---- | -------------- | ---------- |
+| 1    | Sí             |            |
+| 1    | Sí             |            |
+| 2    | Sí             |            |
 
 
 # RIPpuppet
