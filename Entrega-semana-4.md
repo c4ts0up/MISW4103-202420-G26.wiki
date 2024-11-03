@@ -1,5 +1,7 @@
 # monkey-cypress
-
+Se incluyen diversas ejecuciones. Algunas requieren modificaciones en el código para ser perfectamente reproducibles:
+| Seed | Modificaciones |
+| --- | ---- |
 
 
 # RIPpuppet
