@@ -1,4 +1,4 @@
-# Welcome to the MISW4103-202420-G19 wiki!
+# Wiki MISW4103-202420-G19
 
 
 ## Integrantes del Equipo
