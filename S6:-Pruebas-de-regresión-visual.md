@@ -5,6 +5,7 @@ En la anterior entrega se utilizaron las herramientas Kraken y Playwright (Node.
 | ----------- | -------------  | ------- |
 | resemblejs  | Node 18.20.4   | 5.0.0   |
 | pixelmatch  | Node 18.20.4   | 6.0.0   |
+
 La creación de la herramienta se realizó en **Ubuntu 22.04.5 LTS**, por lo que, aunque no es necesario, en caso de problemas de ejecución sería el sistema operativo recomendado.
 
 ### Arquitectura de la aplicación
