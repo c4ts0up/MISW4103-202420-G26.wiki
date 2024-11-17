@@ -16,7 +16,7 @@ Se creó la implementación del análisis VR por separado de las pruebas. De est
 La solución se diseñó de este modo con las siguientes justificaciones:
 1. **Separación de responsabilidades**: la ejecución de los tests, aunque a veces integrable con la regresión visual, es una responsabilidad separada. Por lo tanto, lo correcto es separar en distintos componentes.
 2. **Bajo acoplamiento**: integrar el análisis VR directamente en los tests los acopla a las pruebas creadas, dificultando el mantenimiento y modificación de su comportamiento.
-3. **Flexibilidad**: asociado con lo dicho anteriormente, esta arquitectura permite utilizar distintas _suites _de pruebas y distintos comparadores de imágenes con mayor facilidad, incluso dejando la posibilidad de integrar estas herramientas en un _pipeline_
+3. **Flexibilidad**: asociado con lo dicho anteriormente, esta arquitectura permite utilizar distintas _suites_ de pruebas y distintos comparadores de imágenes con mayor facilidad, incluso dejando la posibilidad de integrar estas herramientas en un _pipeline_
 
 ### Comparación de las herramientas de regresión visual utilizadas
 #### Pros
