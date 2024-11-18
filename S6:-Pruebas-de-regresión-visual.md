@@ -19,9 +19,17 @@ Instrucciones para las pruebas de regresión visual:
 3. Sigue los pasos descritos en ese archivo para realizar las pruebas de regresión visual
 
 ## Pruebas seleccionadas para la versión 4.5.0 al hacer la regresión
+
+### Kraken
 [E1](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 [E3](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 [E5](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
+
+### Playwright
+[E7](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
+[E8](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
+[E9](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
+[E10](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 
 ## Herramientas seleccionadas
 En la anterior entrega se utilizaron las herramientas Kraken y Playwright (Node.js) para crear las pruebas E2E. Por lo tanto, se seleccionaron las siguientes herramientas de regresión visual (VR) para este ejercicio:
