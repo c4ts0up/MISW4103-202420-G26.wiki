@@ -38,6 +38,19 @@ La solución se diseñó de este modo con las siguientes justificaciones:
 #### Pros
 | ResembleJS | PixelMatch |
 | ---------- | ---------- |
+| Configurabilidad alta: ResembleJS permite ajustar la tolerancia de diferencias en los píxeles y definir qué cambios son relevantes. | Ligereza: Es una herramienta más ligera y rápida, ideal para comparaciones rápidas de imágenes. |
+| Soporte para máscaras: Es posible ignorar áreas específicas de las imágenes durante la comparación, lo que resulta útil para omitir secciones dinámicas. | Precisión en píxeles: Ofrece alta precisión en la detección de diferencias, útil para evaluaciones donde cada píxel cuenta. |
+| Fácil integración: Es compatible con múltiples flujos de trabajo y puede ser integrado directamente en proyectos Node.js. | Configuración sencilla: Tiene un API minimalista y fácil de configurar, lo que facilita su adopción en proyectos pequeños y medianos.|
+| Reportes visuales claros: Genera imágenes diferenciadas que destacan las discrepancias entre las imágenes base y las capturas comparadas | Portabilidad: Funciona de forma independiente y no tiene dependencias complejas, lo que permite ejecutarse en diversos entornos. |
+||Buen rendimiento: Adecuado para procesar grandes cantidades de imágenes sin comprometer significativamente el tiempo de ejecución |
+
+#### Cons
+| ResembleJS | PixelMatch |
+| ---------- | ---------- |
+| Rendimiento moderado: Comparado con herramientas más ligeras como PixelMatch, puede ser más lento al procesar grandes volúmenes de imágenes | Menor configurabilidad: No ofrece tantas opciones avanzadas como ResembleJS, lo que puede ser una limitación para escenarios más complejos. |
+| Curva de aprendizaje: La amplia configurabilidad puede ser un desafío para usuarios principiantes, especialmente si se requiere ajustar parámetros avanzados. | Falta de reportes detallados: Las imágenes generadas con las diferencias no son tan visualmente informativas como las de ResembleJS. |
+| Dependencia de Node.js: Aunque es útil para proyectos basados en JavaScript, no es ideal para proyectos que no usen este entorno. | CNo soporta máscaras: No se pueden excluir áreas específicas de la comparación, lo que puede ser problemático para secciones dinámicas de las imágenes.|
+| Menor precisión en ciertos casos: A veces puede ser menos preciso en la detección de pequeñas diferencias si los ajustes de tolerancia no están bien configurados. | Menor comunidad y soporte: Tiene una comunidad más pequeña y menos recursos disponibles en comparación con herramientas más maduras como ResembleJS. |
 
 
 ## Evidencias
