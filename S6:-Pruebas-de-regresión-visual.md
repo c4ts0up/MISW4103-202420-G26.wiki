@@ -1,16 +1,14 @@
-# Entrega S6: Pruebas de regresión visual
-
-## Estrategia de Pruebas actualizada
+# Estrategia de Pruebas actualizada
 [Estrategia de Pruebas 2 Actualizada](https://uniandes-my.sharepoint.com/:b:/g/personal/m_diaza2_uniandes_edu_co/EeYGxlrtwmpFmmhlQMnHLJABzGXbPGozckR5Md_eUl459A?e=Ek7o3b)
 
-## Estructura del Proyecto
+# Estructura del Proyecto
 El repositorio está dividido en dos ramas principales, que representan las versiones del código que se analizaron para la Aplicación Bajo Pruebas (ABP):
 
 `version/5.96.0`: Contiene el código para realizar las pruebas en la versión 5.96.0
 
 `version/4.5.0`: Contiene el código para realizar las pruebas en la versión 4.5.0
 
-## Pruebas de Regresión Visual
+# Pruebas de Regresión Visual
 El repositorio incluye un conjunto de pruebas de regresión visual que permiten comparar visualmente las diferencias entre ejecuciones.
 
 Instrucciones para las pruebas de regresión visual:
@@ -18,20 +16,20 @@ Instrucciones para las pruebas de regresión visual:
 2. Allí encontrarás un archivo `README.md` con las instrucciones detalladas para configurar y ejecutar las pruebas visuales.
 3. Sigue los pasos descritos en ese archivo para realizar las pruebas de regresión visual
 
-## Pruebas seleccionadas para la versión 4.5.0 al hacer la regresión
+# Pruebas seleccionadas para la versión 4.5.0 al hacer la regresión
 
-### Kraken
+## Kraken
 [E1](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 [E3](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 [E5](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 
-### Playwright
+## Playwright
 [E7](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 [E8](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 [E9](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 [E10](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
 
-## Herramientas seleccionadas
+# Herramientas seleccionadas
 En la anterior entrega se utilizaron las herramientas Kraken y Playwright (Node.js) para crear las pruebas E2E. Por lo tanto, se seleccionaron las siguientes herramientas de regresión visual (VR) para este ejercicio:
 | Herramienta | Framework      | Versión |
 | ----------- | -------------  | ------- |
@@ -40,18 +38,18 @@ En la anterior entrega se utilizaron las herramientas Kraken y Playwright (Node.
 
 La creación de la herramienta se realizó en **Ubuntu 22.04.5 LTS**, por lo que, aunque no es necesario, en caso de problemas de ejecución sería el sistema operativo recomendado.
 
-### Arquitectura de la aplicación
+## Arquitectura de la aplicación
 ![pa-arquitectura-entrega-s6](https://github.com/user-attachments/assets/706e79b9-68f8-44b2-ac11-e2212d19e83a)
 Se creó la implementación del análisis VR por separado de las pruebas. De este modo, se puede utilizar cualquier suite de tests y analizar los resultados posteriormente con distintas herramientas de comparación visual.
 
-### Justificación
+## Justificación
 La solución se diseñó de este modo con las siguientes justificaciones:
 1. **Separación de responsabilidades**: la ejecución de los tests, aunque a veces integrable con la regresión visual, es una responsabilidad separada. Por lo tanto, lo correcto es separar en distintos componentes.
 2. **Bajo acoplamiento**: integrar el análisis VR directamente en los tests los acopla a las pruebas creadas, dificultando el mantenimiento y modificación de su comportamiento.
 3. **Flexibilidad**: asociado con lo dicho anteriormente, esta arquitectura permite utilizar distintas _suites_ de pruebas y distintos comparadores de imágenes con mayor facilidad, incluso dejando la posibilidad de integrar estas herramientas en un _pipeline_
 
-### Comparación de las herramientas de regresión visual utilizadas
-#### Pros
+## Comparación de las herramientas de regresión visual utilizadas
+### Pros
 | ResembleJS | PixelMatch |
 | ---------- | ---------- |
 | Configurabilidad alta: ResembleJS permite ajustar la tolerancia de diferencias en los píxeles y definir qué cambios son relevantes. | Ligereza: Es una herramienta más ligera y rápida, ideal para comparaciones rápidas de imágenes. |
@@ -60,7 +58,7 @@ La solución se diseñó de este modo con las siguientes justificaciones:
 | Reportes visuales claros: Genera imágenes diferenciadas que destacan las discrepancias entre las imágenes base y las capturas comparadas | Portabilidad: Funciona de forma independiente y no tiene dependencias complejas, lo que permite ejecutarse en diversos entornos. |
 ||Buen rendimiento: Adecuado para procesar grandes cantidades de imágenes sin comprometer significativamente el tiempo de ejecución |
 
-#### Cons
+### Cons
 | ResembleJS | PixelMatch |
 | ---------- | ---------- |
 | Rendimiento moderado: Comparado con herramientas más ligeras como PixelMatch, puede ser más lento al procesar grandes volúmenes de imágenes | Menor configurabilidad: No ofrece tantas opciones avanzadas como ResembleJS, lo que puede ser una limitación para escenarios más complejos. |
@@ -69,6 +67,6 @@ La solución se diseñó de este modo con las siguientes justificaciones:
 | Menor precisión en ciertos casos: A veces puede ser menos preciso en la detección de pequeñas diferencias si los ajustes de tolerancia no están bien configurados. | Menor comunidad y soporte: Tiene una comunidad más pequeña y menos recursos disponibles en comparación con herramientas más maduras como ResembleJS. |
 
 
-## Evidencias
+# Evidencias
 | Funcionalidad | Escenario | Incidencia | Evidencias VR |
 | ------------- | --------- | ---------- | ------------- |
