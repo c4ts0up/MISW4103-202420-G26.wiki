@@ -39,8 +39,8 @@ En la anterior entrega se utilizaron las herramientas Kraken y Playwright (Node.
 
 La creación de la herramienta se realizó en **Ubuntu 22.04.5 LTS**, por lo que, aunque no es necesario, en caso de problemas de ejecución sería el sistema operativo recomendado.
 
-## Arquitectura de la aplicación
-![pa-arquitectura-entrega-s6](https://github.com/user-attachments/assets/706e79b9-68f8-44b2-ac11-e2212d19e83a)
+##  Arquitectura de la aplicación
+![pa-arquitectura-entrega-s6](https://github.com/user-attachments/assets/287ac32c-13b9-4b49-a9a4-0ba0ed1e905c)
 Se creó la implementación del análisis VR por separado de las pruebas. De este modo, se puede utilizar cualquier suite de tests y analizar los resultados posteriormente con distintas herramientas de comparación visual.
 
 ## Justificación
