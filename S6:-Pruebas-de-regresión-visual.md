@@ -1,5 +1,8 @@
 # Entrega S6: Pruebas de regresión visual
 
+## Estrategia de Pruebas actualizada
+[Estrategia de Pruebas 2 Actualizada](https://uniandes-my.sharepoint.com/:b:/g/personal/m_diaza2_uniandes_edu_co/EeYGxlrtwmpFmmhlQMnHLJABzGXbPGozckR5Md_eUl459A?e=Ek7o3b)
+
 ## Estructura del Proyecto
 El repositorio está dividido en dos ramas principales, que representan las versiones del código que se analizaron para la Aplicación Bajo Pruebas (ABP):
 
