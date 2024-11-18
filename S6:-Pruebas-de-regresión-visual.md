@@ -68,7 +68,14 @@ La solución se diseñó de este modo con las siguientes justificaciones:
 | Menor precisión en ciertos casos: A veces puede ser menos preciso en la detección de pequeñas diferencias si los ajustes de tolerancia no están bien configurados. | Menor comunidad y soporte: Tiene una comunidad más pequeña y menos recursos disponibles en comparación con herramientas más maduras como ResembleJS. |
 
 
-# Evidencias
+# Evidencias y resultados
+Estas son [las evidencias](https://github.com/user-attachments/files/17794719/evidences.zip) utilizadas para realizar las pruebas de VR.
+
+[*Resultados VR ResembleJS*](https://github.com/user-attachments/files/17794728/resemble_results.zip)
+
+[*Resultados VR PixelMatch*](https://github.com/user-attachments/files/17794733/pixelmatch_results.zip)
+
+
 | Funcionalidad | Escenario | Incidencia | Evidencias VR |
 | ------------- | --------- | ---------- | ------------- |
 
