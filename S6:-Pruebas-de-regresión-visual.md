@@ -70,3 +70,7 @@ La solución se diseñó de este modo con las siguientes justificaciones:
 # Evidencias
 | Funcionalidad | Escenario | Incidencia | Evidencias VR |
 | ------------- | --------- | ---------- | ------------- |
+
+# Demo
+Video explicativo de funcionamiento de las pruebas de regresión visual junto a explicaciones del proceso de desarrollo realizado
+[Ver en Stream en OneDrive Uniandes](https://uniandes-my.sharepoint.com/:v:/g/personal/a_baccap_uniandes_edu_co/Ec8OhOTHtmRAlDR8Zk8JYxEBp36KUhom9DwvJmOljAHAJQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DZ4KBq)
