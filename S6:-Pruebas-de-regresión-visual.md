@@ -17,6 +17,7 @@ Instrucciones para las pruebas de regresión visual:
 3. Sigue los pasos descritos en ese archivo para realizar las pruebas de regresión visual
 
 # Pruebas seleccionadas para la versión 4.5.0 al hacer la regresión
+Se seleccionaron 7 escenarios en total para cubrir 5 funcionalidades de Ghost para realizar las pruebas de regresión visual. Los detalles se encuentran en los links correspondientes:
 
 ## Kraken
 [E1](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Escenarios-Seleccionados-para-Pruebas)
