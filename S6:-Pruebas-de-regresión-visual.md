@@ -75,10 +75,6 @@ Estas son [las evidencias](https://github.com/user-attachments/files/17794719/ev
 
 [*Resultados VR PixelMatch*](https://github.com/user-attachments/files/17794733/pixelmatch_results.zip)
 
-
-| Funcionalidad | Escenario | Incidencia | Evidencias VR |
-| ------------- | --------- | ---------- | ------------- |
-
 # Demo
 Video explicativo de funcionamiento de las pruebas de regresión visual junto a explicaciones del proceso de desarrollo realizado
 [Ver en Stream en OneDrive Uniandes](https://uniandes-my.sharepoint.com/:v:/g/personal/a_baccap_uniandes_edu_co/Ec8OhOTHtmRAlDR8Zk8JYxEBp36KUhom9DwvJmOljAHAJQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DZ4KBq)
