@@ -1,6 +1,90 @@
 # Playwright
 
+## Estrategias de Generación de Datos
+
+En el archivo config.ts, las estrategias de generación de datos están definidas bajo el objeto data, en donde la estrategia para los datos varía dependiendo de la que se quiera utilizar. Las estrategias de generación de datos para las pruebas definidas en el archivo config.ts juegan un papel fundamental en la personalización del comportamiento de los escenarios de prueba, permitiendo diferentes enfoques para la provisión de datos. Estas estrategias son utilizadas para determinar cómo se generan los datos que alimentan los test, de acuerdo con tres enfoques principales: aleatorio, pseudo-aleatorio o a priori. 
+
+### **Aleatorio (RANDOM):**
+
+**Descripción:** Los datos generados son completamente aleatorios, lo que significa que no siguen ningún patrón o relación predefinida.
+
+**Aplicación en los escenarios de prueba:** Si se utilizara esta estrategia, los datos de los títulos, contenidos y fechas de publicación serían generados aleatoriamente para cada prueba, lo que podría ayudar a verificar cómo el sistema maneja una variedad infinita de entradas sin patrones específicos.
+
+**En el Data Provider:** La clase DataProvider seleccionaría un PostRandomProvider para generar el título, contenido, fecha y hora de las publicaciones.
+
+### **Pseudo-Aleatorio Dinámico (PSEUDO_RANDOM):**
+
+**Descripción:** Los datos son generados aleatoriamente, pero guardan alguna relación lógica o coherencia dentro de un mismo conjunto de datos. Esto permite que los datos se relacionen entre sí de forma controlada, pero aún así tengan un componente de aleatoriedad.
+
+**Aplicación en los escenarios de prueba:** Este enfoque podría ser útil en los casos donde se desea probar diferentes combinaciones de fecha y hora, asegurando que los datos generados sigan un patrón coherente con el contexto de la prueba.
+
+**En el Data Provider:** Se utilizaría un PostRelatedProvider para generar datos relacionados, asegurando que las publicaciones tengan una fecha y hora que respalden la coherencia del conjunto de pruebas.
+
+### **Pool A Priori (A_PRIORI):**
+
+**Descripción:** Los datos son pre-generados y almacenados. Esto implica que no se genera ningún dato de forma dinámica durante la prueba, sino que se reutilizan datos que se han preparado previamente. Esta estrategia es útil cuando se desea controlar estrictamente los datos utilizados en las pruebas.
+
+**Aplicación en los escenarios de prueba:** Al emplear esta estrategia, los datos de las publicaciones, como el título, el contenido y la fecha de publicación, se generan de antemano, lo que permite verificar el comportamiento del sistema con un conjunto fijo y conocido de datos. Esto asegura que las pruebas se ejecuten bajo condiciones muy controladas, lo que es especialmente útil para verificar si el sistema maneja correctamente las fechas válidas o inválidas.
+
+**En el Data Provider:** La estrategia PostAPrioriProvider se utilizaría para recuperar datos predefinidos para los posts, asegurando que las publicaciones de prueba tengan valores específicos ya almacenados, tanto para títulos, contenidos, fechas y horas.
+
+## Escenarios Aplicados
+
+## [**Funcionalidad 6: Programar una publicación**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
+
+### **E1: Programar una publicación con fecha válida**
+En este escenario, se prueba que un administrador puede programar correctamente una publicación con una fecha y hora válidas. La prueba verifica que, al ingresar la información correcta, la publicación se programe y aparezca en la lista de publicaciones programadas. La estrategia de Pool a Priori utilizaría fechas y horas predefinidas, asegurando que el sistema reciba siempre datos válidos. El pseudo-aleatorio dinámico generaría fechas dentro de un rango válido, mientras que el aleatorio podría generar datos de fecha y hora completamente aleatorios, lo que pondría a prueba la robustez del sistema ante posibles errores.
+
+### **E2: Programar una publicación con fecha inválida**
+Este escenario valida cómo el sistema maneja una fecha inválida al intentar programar una publicación. El administrador intenta programar una publicación con una fecha no válida (por ejemplo, en el pasado o con una hora fuera de rango). Con Pool a Priori, se usarían fechas predefinidas incorrectas para asegurar que el sistema identifique y maneje estos errores. El pseudo-aleatorio dinámico podría generar fechas incorrectas dentro de los límites establecidos, mientras que el aleatorio podría probar cómo el sistema responde ante fechas completamente inesperadas y erróneas, verificando la robustez del manejo de errores.
+
+## [**Funcionalidad 7: Agregar un miembro a la página**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
+
+### **E3: Crear un nuevo miembro con un correo válido**
+En este escenario, se prueba que un administrador puede agregar un miembro con un correo válido. El administrador ingresa un nombre y correo válidos y guarda la información, lo que debería agregar el nuevo miembro correctamente en la lista. La estrategia de Pool a Priori usaría correos válidos predefinidos, asegurando que el sistema reciba siempre datos correctos. El pseudo-aleatorio dinámico generaría correos válidos dentro de patrones conocidos, mientras que el aleatorio podría generar correos válidos completamente nuevos, verificando la flexibilidad del sistema para aceptar distintos formatos.
+
+### **E4: Crear un nuevo miembro con un correo inválido**
+Este escenario verifica cómo el sistema maneja un correo inválido antes de permitir la creación del miembro. El administrador intenta ingresar un correo inválido (sin el símbolo "@"), lo que debería generar un borde rojo alrededor del campo de correo. Posteriormente, el administrador corrige el correo a uno válido, y el sistema debería aceptar el cambio sin errores. La estrategia de Pool a Priori utilizaría correos inválidos predefinidos para asegurar que el sistema maneje adecuadamente estos casos. El pseudo-aleatorio dinámico generaría correos con errores dentro de patrones conocidos, mientras que el aleatorio probaría cómo el sistema responde a entradas completamente incorrectas, evaluando su capacidad para manejar errores y correcciones.
+
+## [**Funcionalidad 8: Configurar el idioma de las publicaciones**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
+
+### **E5: Cambiar configuración de idioma válido**
+Este escenario verifica que un administrador pueda cambiar el idioma de las publicaciones a uno válido. El administrador selecciona un idioma válido desde las opciones de configuración, lo edita y guarda el cambio. El sistema debería actualizar el idioma correctamente y reflejar la modificación en la interfaz. La estrategia de Pool a Priori utilizaría idiomas predefinidos válidos, asegurando que el sistema siempre reciba un idioma aceptable. El pseudo-aleatorio dinámico generaría códigos de idioma válidos basados en patrones conocidos, mientras que el aleatorio podría incluir nuevos idiomas válidos dentro de los estándares, evaluando la flexibilidad del sistema para aceptar distintos códigos.
+
+### **E6: Cambiar configuración de idioma inválido**
+En este escenario se prueba cómo el sistema maneja la entrada de un idioma inválido. El administrador intenta cambiar el idioma a un código inválido, lo que debería resultar en un error o en que el sistema no guarde el cambio. Tras ingresar un código inválido, el sistema debería no permitir que el idioma se guarde y debería mantener el idioma original. La estrategia de Pool a Priori utilizaría códigos de idioma predefinidos que son inválidos, asegurando que el sistema detecte estos errores de entrada. El pseudo-aleatorio dinámico generaría códigos de idioma incorrectos dentro de patrones comunes, mientras que el aleatorio generaría códigos completamente inválidos, evaluando la capacidad del sistema para manejar estos casos de error.
+
 # Kraken
+
+## Estrategias de Generación de Datos
+
+Para el caso de Kraken, se han empleado tres enfoques principales en la estrategia de generación de datos para las pruebas: Pool a Priori, Pseudo-Aleatorio Dinámico y Aleatorio. Cada una de estas estrategias tiene un propósito específico y se utiliza según el tipo de prueba que se esté ejecutando, permitiendo una flexibilidad en la generación de datos y asegurando que el sistema se pueda evaluar bajo diversas condiciones.
+
+### **1. Pool a Priori**
+
+**Descripción:** En esta estrategia, los datos se toman de un conjunto predefinido y almacenado, que es proporcionado por el archivo properties.json. Esta estrategia se utiliza para asegurar que los datos utilizados en las pruebas sean coherentes y controlados, permitiendo una verificación precisa del comportamiento del sistema con entradas conocidas.
+
+**Aplicación en Kraken:** Los datos predefinidos en properties.json se emplean para alimentar las pruebas, asegurando que las entradas de datos como nombres, emails, fechas y otros valores críticos sean consistentes a lo largo de las ejecuciones. Esta estrategia es ideal para las pruebas donde se requiere un conjunto fijo de datos para verificar la integridad del sistema.
+
+**Ventajas:** Garantiza que los datos sean siempre los mismos, lo que facilita la reproducibilidad de las pruebas y la depuración de fallos.
+
+### 2. Pseudo-Aleatorio Dinámico
+
+**Descripción:** En este enfoque, los datos se generan de manera pseudo-aleatoria, pero respetando ciertas restricciones necesarias para garantizar que los datos sean válidos y relevantes para la prueba. Para esto, se utilizan pasos específicos definidos en el flujo de prueba que controlan cómo se generan los datos.
+
+**Aplicación en Kraken:** Se utiliza la librería Faker para generar datos como nombres, emails, fechas y otros campos, pero con restricciones que aseguran que los datos generados sean apropiados para cada tipo de prueba. Por ejemplo, la fecha generada podría ser válida dentro de un rango específico o el email generado podría seguir un formato correcto.
+
+**Ventajas:** Permite generar datos variados sin perder control sobre su validez, lo que es útil para pruebas que requieren un grado de aleatoriedad, pero que necesitan mantener la coherencia y la relevancia de los datos generados.
+
+### **3. Aleatorio**
+
+**Descripción:** En esta estrategia, los datos son generados de manera completamente aleatoria, sin restricciones predefinidas, lo que implica una mayor variabilidad en los resultados. Esta estrategia es útil cuando se necesita probar el sistema con datos completamente impredecibles.
+
+**Aplicación en Kraken:** Para la generación de datos aleatorios, Kraken utiliza su propia herramienta que genera cadenas de texto, correos electrónicos, fechas y nombres de manera completamente aleatoria. Esto permite simular entradas de datos que no siguen ningún patrón específico, lo que es útil para evaluar cómo el sistema maneja entradas totalmente imprevisibles.
+
+**Ventajas:** Ofrece una cobertura amplia y diversa de casos posibles, ideal para probar la capacidad del sistema para manejar datos impredecibles y situaciones no contempladas.
+
+## Escenarios Aplicados
 
 ## [**Funcionalidad 6: Programar una publicación**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
 
