@@ -1,3 +1,7 @@
+# Playwright
+
+# Kraken
+
 ## [**Funcionalidad 6: Programar una publicación**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
 
 ### **E1: Programar publicación con fecha valida**
