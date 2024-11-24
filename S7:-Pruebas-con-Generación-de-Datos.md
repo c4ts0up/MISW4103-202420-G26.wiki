@@ -1,3 +1,5 @@
+Para esta entrega se han definido 45 escenarios en Playwright y 15 en Kraken para un total de 60 escenarios que se han probado, a continuación puede ver la descripción y distribución de los escenarios en las herramientas y su funcionamiento.
+
 # Playwright
 
 ## Estrategias de Generación de Datos
