@@ -198,3 +198,6 @@ En este escenario, el usuario accede a la configuración de idiomas y cambia el 
 
 _**E6.3 - Cambiar el idioma por un código inválido - Estrategia Datos Aleatorios**_
 En este escenario, el usuario intenta cambiar el idioma del sitio ingresando un valor completamente aleatorio. El sistema debe detectar que la entrada es inválida y rechazar el cambio. Se aplica la estrategia Datos Aleatorios, ya que los valores generados no tienen restricciones ni patrones específicos, evaluando cómo el sistema maneja entradas inesperadas o incluso maliciosas. Esto permite validar la robustez y seguridad de las validaciones frente a datos impredecibles.
+
+# Incidencias
+Se hallaron 7 incidencias relacionadas al manejo de datos inválidos. Estas están [etiquetadas con "invalid"](https://github.com/c4ts0up/MISW4103-202420-G26/labels/invalid) y van desde **INC21 **hasta **INC27**
