@@ -4,7 +4,7 @@ Para esta entrega se han definido 45 escenarios en Playwright y 15 en Kraken par
 
 ## Estrategias de Generación de Datos
 ![data-generation-arch](https://github.com/user-attachments/assets/298fbdf0-5a19-4cdd-ae87-9745dfbf94cb)
-Se creo un nuevo "módulo" para unificar las distintas estrategias de generación de datos utilizando el patrón de diseño de software de [_strategy_](https://en.wikipedia.org/wiki/Strategy_pattern). Dependiendo de la estrategia que se desee utilizar, esta se puede configurar en el archivo `./tests/config/config.ts` (indicaciones específicas disponibles en el `README.md`). De este modo, se redujo el trabajo que se necesitaba para incorporar todas las estrategias en todos los tests y se redujo la futura carga de trabajo si se requiere incorporar nuevas estrategias o modificar las estrategias de generación de datos.
+Se creo un nuevo "módulo" para unificar las distintas estrategias de generación de datos utilizando el patrón de diseño de software de [_strategy_](https://en.wikipedia.org/wiki/Strategy_pattern). Dependiendo de la estrategia que se desee utilizar, esta se puede configurar en el archivo `./tests/config/config.ts` (indicaciones específicas disponibles en el `README.md`). De este modo, se redujo el trabajo que se necesitaba para incorporar todas las estrategias en todos los tests y se redujo la futura carga de trabajo si se requiere incorporar nuevas estrategias o modificar las estrategias de generación de datos. Por ejemplo, se pudieron deducir nuevos escenarios rápidamente cambiando los valores frontera y la estrategia de generación.
 
 Adicionalmente, se identificaron tres dominios de datos que se necesitaban cargar para la prueba: datos de miembros, datos de un _post_ y datos de configuración de un admin ("_settings_"). Por lo tanto, se dividieron en distintos proveedores de datos.
 
@@ -34,7 +34,27 @@ Por último, se soportan las tres estrategias de generación de datos de prueba:
 
 **En el Data Provider:** La estrategia PostAPrioriProvider se utilizaría para recuperar datos predefinidos para los posts, asegurando que las publicaciones de prueba tengan valores específicos ya almacenados, tanto para títulos, contenidos, fechas y horas.
 
+## Conteo de escenarios
+Ya que se tienen 15 escenarios base (5 son nuevos y evalúan _distintos_ casos frontera) y 3 estrategias de generación de datos para cada escenario, se tiene un total de 45 escenarios en esta suite de pruebas. 
+
 ## Escenarios Aplicados
+## [**Funcionalidad 3: Eliminar un miembro**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
+### E7: Delete member
+Se borra un miembro existente del servicio web exitosamente.
+
+## [**Funcionalidad 5: Actualizar el correo de un miembro**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
+### E8: Correo válido
+El correo actualizado es válido, entonces se actualiza exitosamente.
+### E9: Correo inválido (sin dominio)
+El correo actualizado es inválido ya que no tiene dominio, entonces no se actualiza.
+### E10: Correo inválido (repetido)
+El correo actualizado es inválido ya que está repetido, entonces no se actualiza.
+### E11: Correo inválido (sin arroba)
+El correo actualizado es inválido ya que no tiene arroba (@), entonces no se actualiza.
+### E12: Correo inválido (muy largo)
+El correo actualizado es inválido ya que es demasiado largo (191 caracteres), entonces no se actualiza.
+### E13: Correo inválido (vacío)
+El correo actualizado es inválido ya que es demasiado corto (está vacío), entonces no se actualiza.
 
 ## [**Funcionalidad 6: Programar una publicación**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
 
@@ -49,8 +69,14 @@ Este escenario valida cómo el sistema maneja una fecha inválida al intentar pr
 ### **E3: Crear un nuevo miembro con un correo válido**
 En este escenario, se prueba que un administrador puede agregar un miembro con un correo válido. El administrador ingresa un nombre y correo válidos y guarda la información, lo que debería agregar el nuevo miembro correctamente en la lista. La estrategia de Pool a Priori usaría correos válidos predefinidos, asegurando que el sistema reciba siempre datos correctos. El pseudo-aleatorio dinámico generaría correos válidos dentro de patrones conocidos, mientras que el aleatorio podría generar correos válidos completamente nuevos, verificando la flexibilidad del sistema para aceptar distintos formatos.
 
-### **E4: Crear un nuevo miembro con un correo inválido**
+### **E4: Crear un nuevo miembro con un correo inválido (sin arroba)**
 Este escenario verifica cómo el sistema maneja un correo inválido antes de permitir la creación del miembro. El administrador intenta ingresar un correo inválido (sin el símbolo "@"), lo que debería generar un borde rojo alrededor del campo de correo. Posteriormente, el administrador corrige el correo a uno válido, y el sistema debería aceptar el cambio sin errores. La estrategia de Pool a Priori utilizaría correos inválidos predefinidos para asegurar que el sistema maneje adecuadamente estos casos. El pseudo-aleatorio dinámico generaría correos con errores dentro de patrones conocidos, mientras que el aleatorio probaría cómo el sistema responde a entradas completamente incorrectas, evaluando su capacidad para manejar errores y correcciones.
+
+### E14: Crear un nuevo miembro con un correo inválido (sin dominio)
+Se intenta crear un nuevo miembro con un correo inválido ya que no tiene dominio. Por lo tanto, no se puede crear el nuevo miembro a menos de que se cambie el correo por uno válido.
+
+### E15: Crear un nuevo miembro con un correo inválido (demasiado largo)
+Se intenta crear un nuevo miembro con un correo inválido ya que excede los 191 caracteres. Por lo tanto, no se puede crear el nuevo miembro a menos de que se cambie el correo por uno válido.
 
 ## [**Funcionalidad 8: Configurar el idioma de las publicaciones**](https://github.com/c4ts0up/MISW4103-202420-G26/wiki/Listado-de-Funcionalidades)
 
