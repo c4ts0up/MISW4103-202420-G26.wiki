@@ -3,8 +3,12 @@ Para esta entrega se han definido 45 escenarios en Playwright y 15 en Kraken par
 # Playwright
 
 ## Estrategias de Generación de Datos
+![data-generation-arch](https://github.com/user-attachments/assets/298fbdf0-5a19-4cdd-ae87-9745dfbf94cb)
+Se creo un nuevo "módulo" para unificar las distintas estrategias de generación de datos utilizando el patrón de diseño de software de [_strategy_](https://en.wikipedia.org/wiki/Strategy_pattern). Dependiendo de la estrategia que se desee utilizar, esta se puede configurar en el archivo `./tests/config/config.ts` (indicaciones específicas disponibles en el `README.md`). De este modo, se redujo el trabajo que se necesitaba para incorporar todas las estrategias en todos los tests y se redujo la futura carga de trabajo si se requiere incorporar nuevas estrategias o modificar las estrategias de generación de datos.
 
-En el archivo config.ts, las estrategias de generación de datos están definidas bajo el objeto data, en donde la estrategia para los datos varía dependiendo de la que se quiera utilizar. Las estrategias de generación de datos para las pruebas definidas en el archivo config.ts juegan un papel fundamental en la personalización del comportamiento de los escenarios de prueba, permitiendo diferentes enfoques para la provisión de datos. Estas estrategias son utilizadas para determinar cómo se generan los datos que alimentan los test, de acuerdo con tres enfoques principales: aleatorio, pseudo-aleatorio o a priori. 
+Adicionalmente, se identificaron tres dominios de datos que se necesitaban cargar para la prueba: datos de miembros, datos de un _post_ y datos de configuración de un admin ("_settings_"). Por lo tanto, se dividieron en distintos proveedores de datos.
+
+Por último, se soportan las tres estrategias de generación de datos de prueba: completamente aleatorio (_random_), pseudo-aleatorio y _a priori_.
 
 ### **Aleatorio (RANDOM):**
 
