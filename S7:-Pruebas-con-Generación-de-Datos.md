@@ -6,9 +6,11 @@ Para esta entrega se han definido 45 escenarios en Playwright y 15 en Kraken par
 ![data-generation-arch](https://github.com/user-attachments/assets/298fbdf0-5a19-4cdd-ae87-9745dfbf94cb)
 Se creo un nuevo "módulo" para unificar las distintas estrategias de generación de datos utilizando el patrón de diseño de software de [_strategy_](https://en.wikipedia.org/wiki/Strategy_pattern). Dependiendo de la estrategia que se desee utilizar, esta se puede configurar en el archivo `./tests/config/config.ts` (indicaciones específicas disponibles en el `README.md`). De este modo, se redujo el trabajo que se necesitaba para incorporar todas las estrategias en todos los tests y se redujo la futura carga de trabajo si se requiere incorporar nuevas estrategias o modificar las estrategias de generación de datos. Por ejemplo, se pudieron deducir nuevos escenarios rápidamente cambiando los valores frontera y la estrategia de generación.
 
-Adicionalmente, se identificaron tres dominios de datos que se necesitaban cargar para la prueba: datos de miembros, datos de un _post_ y datos de configuración de un admin ("_settings_"). Por lo tanto, se dividieron en distintos proveedores de datos.
+Adicionalmente, se identificaron tres dominios de datos que se necesitaban cargar para la prueba: datos de miembros, datos de un _post_ y datos de configuración de un admin ("_settings_"). Por lo tanto, se dividieron en distintos proveedores de datos y se encapsularon todos en un "gran proveedor", `DataProvider.ts`.
 
-Por último, se soportan las tres estrategias de generación de datos de prueba: completamente aleatorio (_random_), pseudo-aleatorio y _a priori_.
+Para incluir estos casos en todos los tests de la _suite_, se exportó un _fixture_ de _test_ que incluye el _data provider_ en los argumentos de cada test. Este se puede hallar en `./tests/fixtures/dataGenerator.ts`. De este modo, solo se remplazan los datos usados en cada escenario y se utiliza el proveedor.
+
+Por último, se soportan las tres estrategias de generación de datos de prueba: completamente aleatorio (_random_), pseudo-aleatorio y _a priori_. Estas se implementaron para cada uno de los dominios identificados.
 
 ### **Aleatorio (RANDOM):**
 
