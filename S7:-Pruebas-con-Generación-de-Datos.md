@@ -1,4 +1,10 @@
-Para esta entrega se han definido 45 escenarios en Playwright y 15 en Kraken para un total de 60 escenarios que se han probado, a continuación puede ver la descripción y distribución de los escenarios en las herramientas y su funcionamiento.
+| Framework | Tests | 
+| --------- | ----- |
+| Kraken    | 15    |
+| Playwright| 45    |
+| **Total** | **60**|
+
+**Nota**: los 60 escenarios creados corresponden a los 60 escenarios esperados para un equipo de _2 miembros_ de acuerdo al ajuste de carga de trabajo.
 
 # Playwright
 
