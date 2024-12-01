@@ -25,4 +25,4 @@ En esta sección se incluirá una presentación detallada de los resultados de l
 
 [Presentación Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:p:/r/personal/a_baccap_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BF32C49FF-7ECD-44BC-9A48-AF05F6351BD6%7D&file=E8-Sustentacion.pptx&fromShare=true&action=edit&mobileredirect=true)
 
-[Video Explicativo]()
+[Video Explicativo](https://uniandes-my.sharepoint.com/personal/a_baccap_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fbaccap%5Funiandes%5Fedu%5Fco%2FDocuments%2FClases%2FPruebas%2DAutomatizadas%2FE8%2FE8%2DSustentacion%2Dvf%2Emp4&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec931b085%2D1eca%2D48fb%2D9e90%2D289f6dc9f8cb)
