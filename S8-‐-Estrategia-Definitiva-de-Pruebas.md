@@ -1,3 +1,9 @@
+# Inventario de Pruebas Exploratorias
+
+En esta sección se presentan las pruebas exploratorias realizadas que fueron ejecutadas para descubrir comportamientos no cubiertos por las pruebas automatizadas. Se incluye el identificador de la prueba, la fecha de ejecución, el nombre del responsable, la funcionalidad probada, el tipo de prueba, el resultado, la descripción de la prueba, el video asociado y cualquier incidencia relacionada. 
+
+[Inventario-Estrategia-Definitiva.xlsx](https://github.com/user-attachments/files/17967745/Inventario-Estrategia-Definitiva.xlsx)
+
 # Estrategia de pruebas
 
 Este documento describe la estrategia de pruebas, detallando los objetivos, tipos de pruebas, herramientas, recursos y cronogramas. Es esencial para asegurar la calidad del software y garantizar que cumpla con los requisitos establecidos.
