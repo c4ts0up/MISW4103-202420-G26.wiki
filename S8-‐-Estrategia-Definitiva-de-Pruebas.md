@@ -1,8 +1,22 @@
 # Estrategia de pruebas
 
+Este documento describe la estrategia de pruebas, detallando los objetivos, tipos de pruebas, herramientas, recursos y cronogramas. Es esencial para asegurar la calidad del software y garantizar que cumpla con los requisitos establecidos.
+
+[Estrategia de Pruebas Definitiva](https://github.com/user-attachments/files/17967728/S8.-.Estrategia.de.pruebas.pdf)
+
 # Artefactos de código
+En esta sección se presenta el release del código que se ha utilizado durante el proceso de pruebas, incluyendo las versiones y configuraciones necesarias para asegurar la correcta ejecución y trazabilidad de las pruebas.
+
+[Release Pruebas](https://github.com/c4ts0up/MISW4103-202420-G26/releases/tag/v4.0.0)
 
 # Incidencias halladas
+Aquí se mostrará una lista de aproximadamente 30 incidencias encontradas durante las pruebas, destacando errores y comportamientos inesperados. Se incluyen detalles sobre la gravedad y las recomendaciones para su corrección.
+
+[Lista de incidencias](https://github.com/c4ts0up/MISW4103-202420-G26/issues)
 
 # Presentación de resultados
+En esta sección se incluirá una presentación detallada de los resultados de las pruebas, acompañada de un video explicativo que revisa tanto la estrategia de pruebas como la prueba de concepto (PoC).
 
+[Presentación Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:p:/r/personal/a_baccap_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BF32C49FF-7ECD-44BC-9A48-AF05F6351BD6%7D&file=E8-Sustentacion.pptx&fromShare=true&action=edit&mobileredirect=true)
+
+[Video Explicativo]()
